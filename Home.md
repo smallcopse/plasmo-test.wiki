@@ -15,3 +15,8 @@ nvm install 18.16.0
 ```
 npm install -g pnpm
 ```
+
+4. plasmoのセットアップ
+```
+pnpm create plasmo <プロジェクト名>
+```
