@@ -20,3 +20,10 @@ npm install -g pnpm
 ```
 pnpm create plasmo <プロジェクト名>
 ```
+
+
+## 参考
+- https://helog.jp/development/nvm-windows/
+- https://pnpm.io/ja/installation
+- https://zenn.dev/nado1001/articles/plasmo-browser-extension
+
