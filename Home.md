@@ -21,6 +21,12 @@ npm install -g pnpm
 pnpm create plasmo <プロジェクト名>
 ```
 
+5. dev server起動
+
+```
+pnpm dev
+```
+
 
 ## 参考
 - https://helog.jp/development/nvm-windows/
